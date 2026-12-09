@@ -10,4 +10,4 @@ O painel deve criar uma Release imutável com tag `mobile-vX.Y.Z`, anexar `manif
 
 A atualização do pacote Mobile é independente da atualização do aplicativo Android. O APK do launcher possui feed e tags separados em `launcher/mobile/latest.json` e `mobile-launcher-vX.Y.Z`.
 
-A publicação do APK continua bloqueada até a confirmação do certificado de assinatura original e a produção de uma compilação Release assinada com essa mesma chave.
+A publicação do APK continua bloqueada: a chave configurada para produção (`eternal_launcher.jks`) não foi encontrada na cópia de trabalho nem nas pastas locais pesquisadas. O APK disponível para comparação é Debug e usa o identificador `.debug`; não comprova a assinatura da versão de produção. Não substituir por outro keystore.
