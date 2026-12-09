@@ -1,7 +1,7 @@
 # Releases do PC
 
-Cada publicação de modpack PC terá uma versão imutável e identificador próprio de Release. Os assets serão enviados pelo processo administrativo, não por commits comuns.
+Convenção de tag: `pc-vX.Y.Z`.
 
-Convenção planejada de tag: `pc-v<VERSAO>`.
+O ETERNAL UPDATE CENTER cria uma Release imutável por versão, incluindo `manifest.json` e os arquivos aprovados. O manifesto estável `distribution/computador/latest.json` é atualizado depois que os assets forem enviados com sucesso.
 
-O manifesto PC deverá referenciar URLs HTTPS dos assets publicados e informar SHA-256 e tamanho exatos. A integração do ETERNAL UPDATE CENTER e a validação dos redirects do GitHub ainda são pendentes.
+O sincronizador PC aceita apenas URLs HTTPS do GitHub Releases deste repositório e redirecionamentos para os hosts oficiais da CDN do GitHub. Tamanho e SHA-256 são conferidos antes de aplicar qualquer arquivo.
