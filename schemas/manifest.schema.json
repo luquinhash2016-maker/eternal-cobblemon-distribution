@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution./main/schemas/manifest.schema.json",
+  "title": "ETERNAL COBBLEMON remote pack manifest",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["version", "minecraft", "files"],
+  "properties": {
+    "formatVersion": { "type": "integer", "const": 1 },
+    "name": { "type": "string" },
+    "platform": { "type": "string", "enum": ["computador", "mobile"] },
+    "version": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "minecraft": { "type": "string", "const": "1.21.1" },
+    "loader": {
+      "type": ["object", "null"],
+      "properties": {
+        "type": { "type": "string" },
+        "version": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "publishedAt": { "type": "string", "format": "date-time" },
+    "files": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "required": ["path", "url", "sha256", "size"],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^(mods|config|resourcepacks|shaderpacks)/[^\\\\].+$"
+          },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "sha1": { "type": "string", "pattern": "^[A-Fa-f0-9]{40}$" },
+          "sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" },
+          "size": { "type": "integer", "minimum": 1, "maximum": 367001600 },
+          "keep": { "type": "boolean", "default": false },
+          "environment": { "type": "string", "enum": ["client", "*"] },
+          "modId": { "type": "string" },
+          "version": { "type": "string" },
+          "assetPath": { "type": "string" },
+          "previousPath": { "type": ["string", "null"] },
+          "previousSha1": { "type": ["string", "null"], "pattern": "^[A-Fa-f0-9]{40}$" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "removedFiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path"],
+        "properties": {
+          "path": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" },
+          "previousPath": { "type": ["string", "null"] }
+        },
+        "additionalProperties": true
+      },
+      "default": []
+    }
+  }
+}
