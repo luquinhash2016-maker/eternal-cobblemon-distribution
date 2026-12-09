@@ -1,10 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution./main/schemas/manifest.schema.json",
+  "$id": "https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/schemas/manifest.schema.json",
   "title": "ETERNAL COBBLEMON remote pack manifest",
   "type": "object",
   "additionalProperties": true,
-  "required": ["version", "minecraft", "files"],
+  "required": ["platform", "version", "minecraft", "files"],
   "properties": {
     "formatVersion": { "type": "integer", "const": 1 },
     "name": { "type": "string" },
@@ -29,7 +29,7 @@
         "properties": {
           "path": {
             "type": "string",
-            "pattern": "^(mods|config|resourcepacks|shaderpacks)/[^\\\\].+$"
+            "pattern": "^(mods|config|resourcepacks|shaderpacks)/[^\\\\]+$"
           },
           "url": { "type": "string", "format": "uri", "pattern": "^https://" },
           "sha1": { "type": "string", "pattern": "^[A-Fa-f0-9]{40}$" },
