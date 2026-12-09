@@ -1,0 +1,186 @@
+{
+  "formatVersion": 1,
+  "name": "Eternal Cobblemon computador",
+  "platform": "computador",
+  "version": "0.1.13",
+  "minecraft": "1.21.1",
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "publishedAt": "2026-12-09T18:01:47.952Z",
+  "files": [
+    {
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
+      "size": 139966403,
+      "keep": true,
+      "modId": "cuzin",
+      "version": "1.0.0",
+      "environment": "client"
+    },
+    {
+      "path": "mods/Eternal-Core.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "e58a11619099a1d53d3388913b335f992467d927a04d5322371dd9fe5b092716",
+      "size": 15248004,
+      "keep": true,
+      "modId": "eternal_core_bundle",
+      "version": "1.0.0",
+      "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Economia.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "6f3bf49fafbcd2c6d6a3054e26f4312d1fb777eafd94b58e8372b41e40a810a2",
+      "size": 1870455,
+      "keep": true,
+      "modId": "eternal_economy_bundle",
+      "version": "1.0.3",
+      "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Eventos.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "b3f44a9b2f503a341bcb0e2d3796b59d6f247cd3377cc0aa1609b0fb48d5889f",
+      "size": 1527171,
+      "keep": true,
+      "modId": "eternal_events_bundle",
+      "version": "1.0.4",
+      "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Gameplay.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "8bcb47287f47ef23ed82797fec58290e016d1215a4f0b368d293826fa08d0f48",
+      "size": 5204960,
+      "keep": true,
+      "modId": "eternal_gameplay_bundle",
+      "version": "1.0.1",
+      "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Mundo.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "01bf2f2017c9eff8f8d4c8ac18823e445d179cc192c7a339e8e2b58420563c91",
+      "size": 4914303,
+      "keep": true,
+      "modId": "eternal_world_bundle",
+      "version": "1.0.7",
+      "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Performance.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "8133d778f2cfe0ce3822af75f3bc778046ac3b4aa517dc1a8a232fa38d13f121",
+      "size": 3062592,
+      "keep": true,
+      "modId": "eternal_performance_bundle",
+      "version": "1.0.2",
+      "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Pokemon.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "b2dafb7775accc441fb0c198923286891c24407870649e836f999c8fe28e4f26",
+      "size": 35651677,
+      "keep": true,
+      "modId": "eternal_pokemon_bundle",
+      "version": "1.0.2",
+      "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Social.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "32c5335b26766f6fdfa335d139548d8843805fd00430a5b436eecc484d710a57",
+      "size": 1688255,
+      "keep": true,
+      "modId": "eternal_social_bundle",
+      "version": "1.0.2",
+      "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Visual.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "802d1f4cf73a4710b15ef44785f798bad6eb6a623fd81fecd7228016daeabd7d",
+      "size": 8144654,
+      "keep": true,
+      "modId": "eternal_visual_bundle",
+      "version": "1.0.1",
+      "environment": "client"
+    },
+    {
+      "path": "mods/fabric-api-0.116.18-1.21.1.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
+      "size": 2453884,
+      "keep": true,
+      "modId": "fabric-api",
+      "version": "0.116.18+1.21.1",
+      "environment": "*"
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.14-beta.3-mc1.21.1.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "cd9cffc2499ca80b64cfdcb2a906542ffbf5c023de7f3cba487ac56fea58d12a",
+      "size": 1578363,
+      "keep": true,
+      "modId": "sodium",
+      "version": "0.8.14-beta.3+mc1.21.1",
+      "environment": "client"
+    },
+    {
+      "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b",
+      "size": 2234556,
+      "keep": true,
+      "modId": "xaerominimap",
+      "version": "26.6.0",
+      "environment": "*"
+    },
+    {
+      "path": "mods/eternal-server-fix-0.1.2.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "08f341b4a0b935ec7379ecf8c624b630204430b3b11bae05aff87dc9bec91552",
+      "size": 20326,
+      "keep": true,
+      "modId": "eternal_server_fix",
+      "version": "0.1.2",
+      "environment": "*"
+    },
+    {
+      "path": "mods/eternal-social-fix-0.1.10.jar",
+      "url": "",
+      "sha1": "",
+      "sha256": "6769fcc5373753d5b8b3e300d781782018aa99cdb13548b5d0f58aa25305561f",
+      "size": 37838,
+      "keep": true,
+      "modId": "eternal_social_fix",
+      "version": "0.1.10",
+      "environment": "*"
+    }
+  ],
+  "removedFiles": [
+    {
+      "path": "mods/jei-1.21.1-fabric-19.76.1.484.jar",
+      "sha256": "5d39ca877a54e5dc647faa8482bdd4270fc6de3038a71e46f6ca71ff3cebacff",
+      "previousPath": null
+    }
+  ]
+}
