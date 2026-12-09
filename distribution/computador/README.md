@@ -1,11 +1,11 @@
 # Canal de distribuição — PC
 
-O manifesto publicado deste canal será `latest.json`.
+O manifesto estável deste canal será `latest.json`.
 
-Endpoint previsto:
+Após renomear o repositório para remover o ponto final:
 
-`https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution./main/distribution/computador/latest.json`
+`https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/distribution/computador/latest.json`
 
-**Ainda não há `latest.json` neste canal.** Ele será gerado pelo ETERNAL UPDATE CENTER após a integração de publicação e a validação dos URLs de download do GitHub Releases.
+**Ainda não há manifesto publicado.** O ETERNAL UPDATE CENTER local prepara uma Release imutável `pc-vX.Y.Z`, envia os assets e só então atualiza este manifesto.
 
-Não apontar o launcher PC para este caminho enquanto a integração não estiver concluída e testada. O sincronizador PC também precisa aceitar, de forma restrita, os hosts/CDNs oficiais de assets do GitHub Releases; atualmente exige que o host dos arquivos seja igual ao host do manifesto.
+Não configurar o launcher PC até o repositório ser renomeado, a permissão de escrita do GitHub CLI ser confirmada e o primeiro manifesto/asset HTTPS ser testado.
