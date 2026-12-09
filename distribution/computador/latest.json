@@ -2,13 +2,13 @@
   "formatVersion": 1,
   "name": "Eternal Cobblemon computador",
   "platform": "computador",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "minecraft": "1.21.1",
   "loader": {
     "type": "fabric",
     "version": "0.20.1"
   },
-  "publishedAt": "2026-12-09T19:02:06.557Z",
+  "publishedAt": "2026-12-09T19:06:24.051Z",
   "files": [
     {
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
@@ -174,18 +174,13 @@
       "modId": "eternal_social_fix",
       "version": "0.1.10",
       "environment": "*"
-    },
-    {
-      "path": "mods/jei-1.21.1-fabric-19.76.1.484.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.14/mods__jei-1.21.1-fabric-19.76.1.484.jar",
-      "sha1": "657edddc98fa3e387426548d0079aec60a803dbf",
-      "sha256": "5d39ca877a54e5dc647faa8482bdd4270fc6de3038a71e46f6ca71ff3cebacff",
-      "size": 7141160,
-      "keep": false,
-      "modId": "jei",
-      "version": "1.0.0",
-      "environment": "client"
     }
   ],
-  "removedFiles": []
+  "removedFiles": [
+    {
+      "path": "mods/jei-1.21.1-fabric-19.76.1.484.jar",
+      "sha256": "5d39ca877a54e5dc647faa8482bdd4270fc6de3038a71e46f6ca71ff3cebacff",
+      "previousPath": null
+    }
+  ]
 }
