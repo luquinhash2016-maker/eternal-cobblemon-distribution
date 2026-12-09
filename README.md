@@ -2,50 +2,52 @@
 
 Repositório público reservado aos metadados de atualização dos launchers **PC** e **Mobile**. O código-fonte dos launchers, segredos e chaves privadas não pertencem aqui.
 
-## Ação obrigatória antes de ativar os launchers
+## Estado do repositório
 
-O repositório foi criado com ponto final no nome: `eternal-cobblemon-distribution.`. O GitHub permite visualizar e editar os arquivos pelo site, mas os testes de download direto em `raw.githubusercontent.com` no Windows retornaram HTTP 404 para esse nome.
+O repositório já está com o nome canônico:
 
-**Renomeie em Settings → General → Repository name para:**
+`luquinhash2016-maker/eternal-cobblemon-distribution`
 
-`eternal-cobblemon-distribution` (sem ponto final).
+A conta proprietária `luquinhash2016-maker` tem permissão de escrita no repositório. A autenticação do GitHub CLI instalado no Windows deve ser conferida no próprio computador antes da primeira publicação pelo ETERNAL UPDATE CENTER.
 
-Não configure launchers nem publique manifestos antes de concluir essa correção e testar os URLs públicos.
-
-## Estrutura
-
-- `distribution/computador/latest.json`: manifesto estável PC.
-- `distribution/mobile/latest.json`: manifesto estável Mobile.
-- `releases/computador/`: documentação das Releases PC.
-- `releases/mobile/`: documentação das Releases Mobile.
-- `schemas/manifest.schema.json`: contrato do manifesto remoto.
-
-## Endpoints previstos após renomear o repositório
+## Canais e endpoints
 
 - PC: `https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/distribution/computador/latest.json`
-- Mobile: `https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/distribution/mobile/latest.json`
+- Mobile (mods/configurações): `https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/distribution/mobile/latest.json`
+- Mobile (atualização do APK do launcher): `https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/launcher/mobile/latest.json`
 
-Os arquivos `latest.json` **ainda não foram publicados**.
+Os três feeds são independentes. O endpoint do APK Android não pode receber o manifesto do modpack.
 
-## Publicação
+**Estado de publicação verificado em 9 de dezembro de 2026:** ainda não há Releases nem arquivos `latest.json` publicados. Os endpoints retornam 404 até a primeira publicação válida. Isso é intencional; não publicar manifestos vazios ou que apontem para assets inexistentes.
 
-O ETERNAL UPDATE CENTER local foi integrado ao GitHub Releases. Após a renomeação e autenticação do GitHub CLI local com a conta proprietária e permissão de escrita:
+## Publicação pelo ETERNAL UPDATE CENTER
 
-- PC cria Releases `pc-vX.Y.Z`.
-- Mobile cria Releases `mobile-vX.Y.Z`.
-- Os assets de cada Release são imutáveis e o painel atualiza apenas o `latest.json` da plataforma correspondente.
-- O manifesto declara URL HTTPS, tamanho e SHA-256 para cada arquivo.
+- PC cria Releases com tags `pc-vX.Y.Z`.
+- Mobile cria Releases com tags `mobile-vX.Y.Z`.
+- A atualização do APK Android usa tags separadas `mobile-launcher-vX.Y.Z`.
+- Os assets de cada Release são imutáveis e incluem um manifesto de Release.
+- O manifesto estável de cada canal só é atualizado depois que todos os assets correspondentes forem enviados com sucesso.
+- Cada arquivo distribuído deve ter URL HTTPS, tamanho e SHA-256 verificados.
+
+As Releases de distribuição PC/Mobile não devem substituir a Release `latest` do aplicativo PC. A atualização do executável do launcher PC permanece separada do sincronizador do modpack.
 
 ## Regras de segurança
 
 1. Não armazenar fontes dos launchers, senhas, tokens, keystores ou certificados privados neste repositório.
 2. Não enviar APKs/EXEs ou mods por commits comuns.
-3. Assets de Release só podem conter arquivos de redistribuição autorizada.
+3. Assets de Release só podem conter arquivos cuja redistribuição esteja autorizada.
 4. Manter PC e Mobile separados, com versões e manifestos independentes.
 5. Validar tamanho, SHA-256, plataforma, caminhos e origem dos downloads.
-6. Não sobrescrever Releases existentes.
+6. Não sobrescrever Releases existentes; uma versão já publicada é imutável.
 7. Não publicar manifestos vazios ou que apontem para assets ausentes.
+8. Preservar arquivos locais modificados pelo jogador; aplicar remoções remotas somente aos arquivos gerenciados e ainda correspondentes ao hash conhecido.
 
-## Estado atual
+## Pendências antes da primeira distribuição real
 
-Este repositório contém apenas documentação e o esquema do manifesto. Nenhum mod, APK ou EXE foi enviado. Os 31 arquivos importados no Update Center seguem com redistribuição não aprovada. Nenhum manifesto `latest.json` ou Release de distribuição foi publicado.
+- Confirmar no Windows que `gh auth status` mostra `luquinhash2016-maker` e que `gh api repos/luquinhash2016-maker/eternal-cobblemon-distribution --jq .permissions.push` retorna `true`.
+- Reiniciar o ETERNAL UPDATE CENTER para carregar o código atualizado e validar a conexão do CLI.
+- Revisar licenças e aprovar explicitamente os 31 arquivos importados; atualmente continuam sem aprovação de redistribuição.
+- Concluir compilação e testes dos dois launchers de trabalho.
+- Para o APK Android, identificar e confirmar a chave original de assinatura usada na versão distribuída aos jogadores. Não substituir por chave Debug ou keystore diferente.
+
+Nenhum mod, APK ou EXE foi publicado neste repositório até a data da verificação. Os launchers originais não devem ser substituídos até que as novas compilações passem por testes.
