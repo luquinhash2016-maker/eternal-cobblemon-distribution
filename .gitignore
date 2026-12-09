@@ -1,0 +1,29 @@
+# Nunca versionar segredos ou chaves de assinatura
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Nunca versionar binários de distribuição por engano.
+# Os binários aprovados serão anexados a Releases pelo processo de publicação.
+*.jar
+*.apk
+*.aab
+*.exe
+*.msi
+*.zip
+*.7z
+*.part
+*.tmp
+
+# Arquivos locais e temporários
+.DS_Store
+Thumbs.db
+*.log
+storage/
+backups/
