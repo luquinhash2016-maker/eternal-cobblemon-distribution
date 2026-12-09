@@ -1,7 +1,7 @@
 # Releases do Mobile
 
-Cada publicação de modpack Mobile terá uma versão imutável e identificador próprio de Release. Os assets serão enviados pelo processo administrativo, não por commits comuns.
+Convenção de tag: `mobile-vX.Y.Z`.
 
-Convenção planejada de tag: `mobile-v<VERSAO>`.
+O ETERNAL UPDATE CENTER cria uma Release imutável por versão, incluindo `manifest.json` e os arquivos aprovados. O manifesto estável `distribution/mobile/latest.json` é atualizado depois que os assets forem enviados com sucesso.
 
-O manifesto Mobile deverá referenciar URLs HTTPS dos assets publicados e informar SHA-256 e tamanho exatos. A assinatura do APK de atualização do launcher é uma etapa separada e exige confirmar o certificado original.
+O sincronizador Mobile aceita apenas URLs HTTPS do GitHub Releases deste repositório e redirecionamentos para hosts oficiais da CDN do GitHub. Tamanho e SHA-256 são conferidos antes de aplicar arquivos. A atualização do APK do launcher exige, em separado, o certificado original de assinatura.
