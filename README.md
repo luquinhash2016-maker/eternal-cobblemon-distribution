@@ -8,7 +8,7 @@ O repositório já está com o nome canônico:
 
 `luquinhash2016-maker/eternal-cobblemon-distribution`
 
-A conta proprietária `luquinhash2016-maker` tem permissão de escrita no repositório. A autenticação do GitHub CLI instalado no Windows deve ser conferida no próprio computador antes da primeira publicação pelo ETERNAL UPDATE CENTER.
+A conta proprietária `luquinhash2016-maker` tem permissão de escrita no repositório. Em 9 de dezembro de 2026, a autenticação do GitHub CLI no Windows foi verificada como `luquinhash2016-maker`, com escopo `repo`, e a API do repositório confirmou `permissions.push=true`.
 
 ## Canais e endpoints
 
@@ -46,12 +46,17 @@ O GitHub Actions executa `.github/workflows/validate-distribution.yml` quando os
 7. Não publicar manifestos vazios ou que apontem para assets ausentes.
 8. Preservar arquivos locais modificados pelo jogador; aplicar remoções remotas somente aos arquivos gerenciados e ainda correspondentes ao hash conhecido.
 
+## Situação das compilações
+
+- PC 0.1.25: build de teste gerado localmente; Authenticode `NotSigned`. Não anexado a Release.
+- Mobile 1.2.0: código e raiz de compilação isolada preparados; compilação Android ainda não executada.
+- A chave `eternal_launcher.jks` de produção não foi localizada na cópia de trabalho nem nas pastas locais pesquisadas. O único APK encontrado nesta auditoria é Debug (`br.com.eternalcobblemon.launcher.debug`), não serve como prova de assinatura da versão de produção.
+
 ## Pendências antes da primeira distribuição real
 
-- Confirmar no Windows que `gh auth status` mostra `luquinhash2016-maker` e que `gh api repos/luquinhash2016-maker/eternal-cobblemon-distribution --jq .permissions.push` retorna `true`.
-- Reiniciar o ETERNAL UPDATE CENTER para carregar o código atualizado e validar a conexão do CLI.
+- Reiniciar o ETERNAL UPDATE CENTER para carregar o código atualizado; a autenticação local do GitHub CLI e a permissão `push=true` já foram confirmadas.
 - Revisar licenças e aprovar explicitamente os 31 arquivos importados; atualmente continuam sem aprovação de redistribuição.
-- Concluir compilação e testes dos dois launchers de trabalho.
+- Concluir a compilação e os testes do Android. O instalador PC 0.1.25 já foi gerado como build de teste, mas está sem assinatura de código e não foi publicado.
 - Para o APK Android, identificar e confirmar a chave original de assinatura usada na versão distribuída aos jogadores. Não substituir por chave Debug ou keystore diferente.
 
 Nenhum mod, APK ou EXE foi publicado neste repositório até a data da verificação. Os launchers originais não devem ser substituídos até que as novas compilações passem por testes.
