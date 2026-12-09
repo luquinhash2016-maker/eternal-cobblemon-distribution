@@ -1,11 +1,11 @@
 # Canal de distribuição — Mobile
 
-O manifesto publicado deste canal será `latest.json`.
+O manifesto estável deste canal será `latest.json`.
 
-Endpoint previsto:
+Após renomear o repositório para remover o ponto final:
 
-`https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution./main/distribution/mobile/latest.json`
+`https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/distribution/mobile/latest.json`
 
-**Ainda não há `latest.json` neste canal.** Ele será gerado pelo ETERNAL UPDATE CENTER após a integração de publicação e a validação dos URLs de download do GitHub Releases.
+**Ainda não há manifesto publicado.** O ETERNAL UPDATE CENTER local prepara uma Release imutável `mobile-vX.Y.Z`, envia os assets e só então atualiza este manifesto.
 
-Não apontar o APK para este caminho enquanto a integração não estiver concluída e testada. A versão do aplicativo continua dependendo da chave original de assinatura Android para atualizar instalações existentes.
+A atualização do pacote Mobile é independente da atualização do APK do launcher. A publicação de APK continua bloqueada até a confirmação da chave original de assinatura Android.
