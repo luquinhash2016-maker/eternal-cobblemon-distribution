@@ -1,11 +1,13 @@
 # Canal de distribuição — PC
 
-O manifesto estável deste canal será `latest.json`.
-
-Após renomear o repositório para remover o ponto final:
+Manifesto estável reservado:
 
 `https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/distribution/computador/latest.json`
 
-**Ainda não há manifesto publicado.** O ETERNAL UPDATE CENTER local prepara uma Release imutável `pc-vX.Y.Z`, envia os assets e só então atualiza este manifesto.
+O repositório já está com o nome canônico. **Ainda não há manifesto ou Release publicados para este canal**; o endpoint responde 404 até que o ETERNAL UPDATE CENTER publique a primeira versão válida.
 
-Não configurar o launcher PC até o repositório ser renomeado, a permissão de escrita do GitHub CLI ser confirmada e o primeiro manifesto/asset HTTPS ser testado.
+O painel deve criar uma Release imutável com tag `pc-vX.Y.Z`, anexar `manifest.json` e os assets permitidos, verificar tamanho e SHA-256 e somente então atualizar este `latest.json`.
+
+O manifesto de mods/configurações do PC é separado da atualização do executável do launcher. As Releases `pc-vX.Y.Z` não devem ser promovidas para substituir a Release `latest` do aplicativo.
+
+Não ativar o feed em compilações distribuídas aos jogadores antes de testar o primeiro manifesto e todos os downloads em uma cópia isolada do diretório Minecraft.
