@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/luquinhash2016-maker/eternal-cobblemon-distribution/main/schemas/android-launcher-update.schema.json",
+  "title": "ETERNAL Android launcher update feed",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["code", "version", "created_at", "files", "default_body", "bodies"],
+  "properties": {
+    "code": { "type": "integer", "minimum": 1 },
+    "version": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "created_at": { "type": "string", "minLength": 1 },
+    "default_cloud_drive": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/cloudDrive" }
+      ]
+    },
+    "cloud_drives": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/cloudDrive" }
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["file_name", "uri", "arch"],
+        "properties": {
+          "file_name": { "type": "string", "minLength": 1 },
+          "uri": { "type": "string", "format": "uri", "pattern": "^https://github\\.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/mobile-launcher-v" },
+          "arch": { "type": "string", "enum": ["all", "arm", "arm64", "x86", "x86_64"] },
+          "size": { "type": "integer", "minimum": 1 },
+          "sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" }
+        }
+      }
+    },
+    "default_body": { "$ref": "#/$defs/body" },
+    "bodies": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/body" }
+    }
+  },
+  "$defs": {
+    "body": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["language", "markdown"],
+      "properties": {
+        "language": { "type": "string", "minLength": 1 },
+        "markdown": { "type": "string" }
+      }
+    },
+    "cloudDrive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["language", "link"],
+      "properties": {
+        "language": { "type": "string", "minLength": 1 },
+        "link": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "link"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "link": { "type": "string", "format": "uri", "pattern": "^https://" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
