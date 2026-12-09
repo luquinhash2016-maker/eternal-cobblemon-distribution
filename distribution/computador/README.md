@@ -11,3 +11,5 @@ O painel deve criar uma Release imutável com tag `pc-vX.Y.Z`, anexar `manifest.
 O manifesto de mods/configurações do PC é separado da atualização do executável do launcher. As Releases `pc-vX.Y.Z` não devem ser promovidas para substituir a Release `latest` do aplicativo.
 
 Não ativar o feed em compilações distribuídas aos jogadores antes de testar o primeiro manifesto e todos os downloads em uma cópia isolada do diretório Minecraft.
+
+Em 9 de dezembro de 2026, a cópia PC 0.1.25 passou em 12 testes automatizados do sincronizador e o instalador de teste foi gerado localmente, sem assinatura Authenticode. Ele não foi publicado. O GitHub CLI do Windows foi confirmado na conta proprietária com `permissions.push=true`.
