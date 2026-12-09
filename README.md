@@ -31,6 +31,10 @@ Os três feeds são independentes. O endpoint do APK Android não pode receber o
 
 As Releases de distribuição PC/Mobile não devem substituir a Release `latest` do aplicativo PC. A atualização do executável do launcher PC permanece separada do sincronizador do modpack.
 
+## Validação automática
+
+O GitHub Actions executa `.github/workflows/validate-distribution.yml` quando os schemas ou manifestos mudam. Ele valida os JSONs, plataforma, versão do Minecraft, caminhos, URLs de Releases por canal, arquivos duplicados e os campos obrigatórios do APK (nome, tamanho e SHA-256). Canais sem manifesto publicado são ignorados; isso não cria nem publica arquivos automaticamente.
+
 ## Regras de segurança
 
 1. Não armazenar fontes dos launchers, senhas, tokens, keystores ou certificados privados neste repositório.
