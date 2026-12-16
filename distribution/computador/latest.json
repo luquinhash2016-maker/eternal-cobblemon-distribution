@@ -2,17 +2,17 @@
   "formatVersion": 1,
   "name": "Eternal Cobblemon computador",
   "platform": "computador",
-  "version": "0.1.39",
+  "version": "0.1.40",
   "minecraft": "1.21.1",
   "loader": {
     "type": "fabric",
     "version": "0.20.1"
   },
-  "publishedAt": "2026-12-16T17:46:14.681Z",
+  "publishedAt": "2026-12-16T23:53:47.050Z",
   "files": [
     {
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/manifest.json",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/manifest.json",
       "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
       "sha256": "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
       "size": 139966403,
@@ -23,7 +23,7 @@
     },
     {
       "path": "mods/Eternal-Core.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Core.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Core.jar",
       "sha1": "a26076fc5989e5fa3d1e5789cd51dc1ff7f57ac8",
       "sha256": "207b6206afbd94a5bbef3ab24eee3949948d687c081091390d35121f60e2092c",
       "size": 29105146,
@@ -34,7 +34,7 @@
     },
     {
       "path": "mods/Eternal-Eventos.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Eventos.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Eventos.jar",
       "sha1": "e31a5224e0e7362c52ff0e02085eb3650fde8378",
       "sha256": "a613222101bbfe15e685c60873cb949ec90b9438fe3d7acd03924ae8e197838f",
       "size": 1554707,
@@ -45,7 +45,7 @@
     },
     {
       "path": "mods/Eternal-Gameplay.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Gameplay.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Gameplay.jar",
       "sha1": "621c935479625a90b2101b9bb02b21c9f63a922e",
       "sha256": "8eec03c0aeda0bd99754a9378f7b120ff34e92f52cf29977c62710f7a78b8ed0",
       "size": 5321146,
@@ -56,7 +56,7 @@
     },
     {
       "path": "mods/Eternal-Mundo.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Mundo.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Mundo.jar",
       "sha1": "67b0a9ed12cad0c674866d2cd672be22e1d05528",
       "sha256": "f60452407e051acd1e423d20d55f0865629aac58697d49a760032b08116571e4",
       "size": 4986251,
@@ -67,7 +67,7 @@
     },
     {
       "path": "mods/Eternal-Performance.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Performance.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Performance.jar",
       "sha1": "305b145d9c888eb538b3b08cfd924dfdc460ccb5",
       "sha256": "8133d778f2cfe0ce3822af75f3bc778046ac3b4aa517dc1a8a232fa38d13f121",
       "size": 3062592,
@@ -78,7 +78,7 @@
     },
     {
       "path": "mods/Eternal-Social.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Social.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Social.jar",
       "sha1": "b6d1eed735b1a577b4c463c49da5f3ce56668a9d",
       "sha256": "e5be15ec4d7805eca21db5f8196cd2fffd52e1b196315158d08f35ce616ad675",
       "size": 1734508,
@@ -89,7 +89,7 @@
     },
     {
       "path": "mods/Eternal-Visual.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Visual.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Visual.jar",
       "sha1": "6f1d8921bd74629ddececc8b364d61868117de94",
       "sha256": "802d1f4cf73a4710b15ef44785f798bad6eb6a623fd81fecd7228016daeabd7d",
       "size": 8144654,
@@ -100,7 +100,7 @@
     },
     {
       "path": "mods/sodium-fabric-0.8.14-beta.3-mc1.21.1.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/manifest.json",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/manifest.json",
       "sha1": "1291977c6adf83781e8580c6bb7315e0322d7064",
       "sha256": "cd9cffc2499ca80b64cfdcb2a906542ffbf5c023de7f3cba487ac56fea58d12a",
       "size": 1578363,
@@ -111,7 +111,7 @@
     },
     {
       "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/manifest.json",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/manifest.json",
       "sha1": "5fbb03dd3f22c0c3d5466d1366222d7d277a8df3",
       "sha256": "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b",
       "size": 2234556,
@@ -122,7 +122,7 @@
     },
     {
       "path": "mods/Eternal-Pokemon.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Pokemon.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Pokemon.jar",
       "sha1": "82d586967c7441d5b6bd2ec6732024e60e9c10a1",
       "sha256": "6828f3e12e0e12607e91966ae91c75d2c7ae1c79e3c5e7693785f5298ffec949",
       "size": 35579740,
@@ -133,7 +133,7 @@
     },
     {
       "path": "mods/Eternal-Economia.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Economia.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Economia.jar",
       "sha1": "7a3747d0b6c0566832b729ef672c998ae8800c0f",
       "sha256": "cd71958fa446f26d42c8c97b3400466c439a34b6524a3e6cf146977ae596c203",
       "size": 1858402,
@@ -144,7 +144,7 @@
     },
     {
       "path": "mods/eternal-auction-browser-compat-1.1.1.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__eternal-auction-browser-compat-1.1.1.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__eternal-auction-browser-compat-1.1.1.jar",
       "sha1": "acd0bc5cac87237dc0ff22527b9af4fc43134627",
       "sha256": "604db264c68f28497e96e271ec7ac61581e5e06572f4c75e3d9c9452229789f5",
       "size": 10369,
@@ -155,7 +155,7 @@
     },
     {
       "path": "mods/eternal-auction-claim-ui-1.0.3.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__eternal-auction-claim-ui-1.0.3.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__eternal-auction-claim-ui-1.0.3.jar",
       "sha1": "48a94da5b5a50e05003b07ba429a554fdfd1a6e6",
       "sha256": "db445b481c92e5d3e69cc22ccd22aa086ea1b96ecb68ca3ce00ae2471568af98",
       "size": 10308,
@@ -166,7 +166,7 @@
     },
     {
       "path": "mods/eternal-enchanting-0.3.25.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__eternal-enchanting-0.3.25.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__eternal-enchanting-0.3.25.jar",
       "sha1": "9da40dc1feaa175445619a74006a5256867ce9a6",
       "sha256": "73c9c530a5cdb67f8d12cd1b2979b9f31cb186208b2ad8a94677d2445cd48e8f",
       "size": 135609,
@@ -177,7 +177,7 @@
     },
     {
       "path": "mods/eternal-auction-claim-command-1.0.0.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__eternal-auction-claim-command-1.0.0.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__eternal-auction-claim-command-1.0.0.jar",
       "sha1": "0550f1c87ff838012cdfe63cd3d2063c752adf6a",
       "sha256": "e82210042703a8f7f8481b19c535d793934f29df403904082af23f1a6fdade65",
       "size": 5124,
@@ -188,7 +188,7 @@
     },
     {
       "path": "mods/fabric-api-0.116.18-1.21.1.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/manifest.json",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/manifest.json",
       "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
       "sha256": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
       "size": 2453884,
@@ -199,7 +199,7 @@
     },
     {
       "path": "mods/skinrestorer-2.11.1+1.21-fabric.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__skinrestorer-2.11.1_1.21-fabric.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__skinrestorer-2.11.1_1.21-fabric.jar",
       "sha1": "36ca853bf92b71f6ba950af1749a2944711b9e72",
       "sha256": "f935fd69abf5773c6d67592d19875faa21b857000ab15cc0f3cd431c44724f09",
       "size": 291538,
@@ -210,7 +210,7 @@
     },
     {
       "path": "mods/trade-cycling-fabric-1.21.1-1.0.23.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__trade-cycling-fabric-1.21.1-1.0.23.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__trade-cycling-fabric-1.21.1-1.0.23.jar",
       "sha1": "1a3078e1dc8053d77873a8a93c00e059b74c0dc9",
       "sha256": "a940e4cf69b1a0a4ddca3ee980da59c0e2100617317c18e232fcb27bf048da34",
       "size": 521029,
@@ -221,7 +221,7 @@
     },
     {
       "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/resourcepacks__FreshAnimations_v1.11.2_1.20_.zip",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/resourcepacks__FreshAnimations_v1.11.2_1.20_.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
       "sha256": "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e",
       "size": 742790,
@@ -232,7 +232,7 @@
     },
     {
       "path": "mods/punchy-3.2c-fabric-1.21.1.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__punchy-3.2c-fabric-1.21.1.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__punchy-3.2c-fabric-1.21.1.jar",
       "sha1": "1d17836e50402c50c3d8c7bceea3bbfa38a88b41",
       "sha256": "e879396a8de36474c7338c39f35e3fcf6e996c33aa62b2ea7aacd0f2a36ecd61",
       "size": 4233478,
@@ -242,106 +242,48 @@
       "environment": "client"
     },
     {
-      "path": "mods/Eternal-Extras.jar",
-      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.39/mods__Eternal-Extras.jar",
-      "sha1": "d81f25ad67751cb39d6a2463c4919cd7eca51f8c",
-      "sha256": "96f466fd7a448f6176d42e7de26c4e5fe16123e3e91aeb49d0c13ab2b3b8ff5a",
-      "size": 109124355,
+      "path": "mods/Eternal-Extras-1.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Extras-1.jar",
+      "sha1": "dc0271e0ffa5dbf53fcb594e6e2d02d37cddeb28",
+      "sha256": "90fc7c39d90c843bd18f5a544adbcc550c86a62834fc4dc7f73ae1d7fc095d9b",
+      "size": 85927414,
       "keep": false,
-      "modId": "eternal_extras",
-      "version": "1.0.0",
+      "modId": "eternal_extras_1",
+      "version": "1.0.1",
       "environment": "*"
+    },
+    {
+      "path": "mods/Eternal-Extras-2.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__Eternal-Extras-2.jar",
+      "sha1": "571c1158e25aca17b0ff2cff66aa6ddfc063e7ff",
+      "sha256": "3552f7d5b4f7a22a50cdf21f2cc1eddd2494a6d6918de9e3c59f3a47e8573017",
+      "size": 20812775,
+      "keep": false,
+      "modId": "eternal_extras_2",
+      "version": "1.0.1",
+      "environment": "*"
+    },
+    {
+      "path": "mods/eternal-grafico-extra-1.0.1.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-v0.1.40/mods__eternal-grafico-extra-1.0.1.jar",
+      "sha1": "99f2d727c4bfeaf08aae66ca9049c5d9df2539a2",
+      "sha256": "0e478f0182daa4bc8c2edef1ee705d947dc7bb01b0a82a9477136760ba0e743b",
+      "size": 19323,
+      "keep": false,
+      "modId": "eternal_grafico_extra",
+      "version": "1.0.1",
+      "environment": "client"
     }
   ],
   "removedFiles": [
     {
-      "path": "mods/eternal-trophies-1.5.0.jar",
-      "sha256": "c5ed35a0edab1860da626f17a94b2b00f3798d89c08792a4a2581d6e121b3647",
+      "path": "mods/Eternal-Extras.jar",
+      "sha256": "96f466fd7a448f6176d42e7de26c4e5fe16123e3e91aeb49d0c13ab2b3b8ff5a",
       "previousPath": null
     },
     {
-      "path": "mods/AmbientSounds_FABRIC_v6.3.12_mc1.21.1.jar",
-      "sha256": "176be557315f00ff2e3433f5958f1739a2a2661dfc55aff7f9110e96c0ea8a2a",
-      "previousPath": null
-    },
-    {
-      "path": "mods/BetterThanMending-2.2.0.jar",
-      "sha256": "dbbefac7ca5b4302538dda827f365a741dc7a15372b64f02a07abda47a2c111b",
-      "previousPath": null
-    },
-    {
-      "path": "mods/CameraOverhaul-2.1.2-fabric-1.21.1.jar",
-      "sha256": "0b09af97793995b0a93ec0a164ff8d0c189c81e9e07f442974abbac229fe53cd",
-      "previousPath": null
-    },
-    {
-      "path": "mods/CaveDust-3.0.1.jar",
-      "sha256": "e84d70c8392d0af58b433be7106a0d73cec6ab1040a647af5479a1da353a6a93",
-      "previousPath": null
-    },
-    {
-      "path": "mods/cloth-config-15.0.166-fabric.jar",
-      "sha256": "3ddd4363fc38e024253a70ed838cc38f9cb5fff351498eabe29908c6dd0bce65",
-      "previousPath": null
-    },
-    {
-      "path": "mods/continuity-3.0.0+1.21.jar",
-      "sha256": "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4",
-      "previousPath": null
-    },
-    {
-      "path": "mods/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
-      "sha256": "810f00498accd2e95ff2263055b1e86c7ef1e93ab778cdc48eb91e7113b1e2ba",
-      "previousPath": null
-    },
-    {
-      "path": "mods/entity_model_features-3.3.16-1.21-fabric.jar",
-      "sha256": "c5cb26d53a6286a5eda7a10585d48ad91a49291dfd5e21b72117a1f220f9906b",
-      "previousPath": null
-    },
-    {
-      "path": "mods/entity_texture_features-7.2.10-1.21-fabric.jar",
-      "sha256": "13d692613fa71efe50cb602461d3d45a632ea47bc0142d69a8345286c8aad832",
-      "previousPath": null
-    },
-    {
-      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
-      "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
-      "previousPath": null
-    },
-    {
-      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
-      "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
-      "previousPath": null
-    },
-    {
-      "path": "mods/libjf-3.17.3.jar",
-      "sha256": "bcf972e8a0ffc24ddff25319e3fc89feb7cee3d26833bf16e8f53d16ae01b359",
-      "previousPath": null
-    },
-    {
-      "path": "mods/particular-1.21.1-Fabric-1.6.2.jar",
-      "sha256": "a5958e123d692871c433554cceb0f5f8ae66725a1d8a2703a534916d2d7f9c3f",
-      "previousPath": null
-    },
-    {
-      "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
-      "sha256": "0108e0df22f395bed4053b20d05663f98ea89db760c0cf0b7fb2d0edecb5af49",
-      "previousPath": null
-    },
-    {
-      "path": "mods/respackopts-4.14.0-1.21.1.4.jar",
-      "sha256": "8c38228c14841a01034e6371fada5754754a0abf13de843eea1e1d41dc8257f3",
-      "previousPath": null
-    },
-    {
-      "path": "mods/jei-1.21.1-fabric-19.76.1.484.jar",
-      "sha256": "5d39ca877a54e5dc647faa8482bdd4270fc6de3038a71e46f6ca71ff3cebacff",
-      "previousPath": null
-    },
-    {
-      "path": "mods/mezz_config-1.21.1-fabric-0.6.10.jar",
-      "sha256": "2deede07622c6871936ab75f016d05fbc6596230a328cb79705bb7ffd4909d04",
+      "path": "mods/eternal-grafico-extra-1.0.0.jar",
+      "sha256": "161178e7cd65457d61d7aca6bacf1e317c17fb9eeec852a0ecd9f18a70b74813",
       "previousPath": null
     }
   ]
