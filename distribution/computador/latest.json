@@ -354,13 +354,58 @@
   ],
   "removedFiles": [
     {
-      "path": "mods/eternal-pokebuilder-plus-0.3.24.jar",
-      "sha256": "e48a5e1afc877299996788e62f1f0605f7b2adaa95804ec4318df807bafff5d0",
+      "path": "config/eternal-client-graphics-licenses.txt",
+      "sha256": "a2a7361b1cdce3fde9a23fe54d18ea8612c225bfdc9a5d5629d9b2dee5b7363d",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-auction-browser-compat-1.1.1.jar",
+      "sha256": "604db264c68f28497e96e271ec7ac61581e5e06572f4c75e3d9c9452229789f5",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-auction-claim-command-1.0.0.jar",
+      "sha256": "e82210042703a8f7f8481b19c535d793934f29df403904082af23f1a6fdade65",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-auction-claim-ui-1.0.3.jar",
+      "sha256": "db445b481c92e5d3e69cc22ccd22aa086ea1b96ecb68ca3ce00ae2471568af98",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-caixas-nametags-1.0.1.jar",
+      "sha256": "3a75e73ac503a4d9cf8074b94081fe4b7af69a95e403e3c092c563b4bc420937",
+      "previousPath": null
+    },
+    {
+      "path": "mods/Eternal-Extras-1.jar",
+      "sha256": "90fc7c39d90c843bd18f5a544adbcc550c86a62834fc4dc7f73ae1d7fc095d9b",
       "previousPath": null
     },
     {
       "path": "mods/eternal-mercador-rotativo-0.6.6.jar",
       "sha256": "8fd8f02db6c4ccdd0f3028a68823473c01739915b5cb08e225ad8597fd9929b1",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-pokebuilder-plus-0.3.24.jar",
+      "sha256": "e48a5e1afc877299996788e62f1f0605f7b2adaa95804ec4318df807bafff5d0",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-pokebuilder-plus-0.3.29.jar",
+      "sha256": "9f0593afc80f898b19afcb5dcfbe33574e7587d01d193e9b6e17776186c38bbc",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-server-fix-0.1.2.jar",
+      "sha256": "08f341b4a0b935ec7379ecf8c624b630204430b3b11bae05aff87dc9bec91552",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-social-fix-0.1.10.jar",
+      "sha256": "6769fcc5373753d5b8b3e300d781782018aa99cdb13548b5d0f58aa25305561f",
       "previousPath": null
     },
     {
@@ -374,43 +419,13 @@
       "previousPath": null
     },
     {
+      "path": "mods/eternal-texturas-1.1.2.jar",
+      "sha256": "d97f07e4e859ef43d131bbaf2abc428b0bf8555e2d005506223f72241c35c4a6",
+      "previousPath": null
+    },
+    {
       "path": "mods/Eternal-Visual.jar",
-      "sha256": "3f6f069ac58192f9e104661da42326a4020d5efa0fad68c2aa74a0800f450c50",
-      "previousPath": null
-    },
-    {
-      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
-      "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d",
-      "previousPath": null
-    },
-    {
-      "path": "mods/eternal-auction-browser-compat-1.1.1.jar",
-      "sha256": "604db264c68f28497e96e271ec7ac61581e5e06572f4c75e3d9c9452229789f5",
-      "previousPath": null
-    },
-    {
-      "path": "mods/eternal-auction-claim-ui-1.0.3.jar",
-      "sha256": "db445b481c92e5d3e69cc22ccd22aa086ea1b96ecb68ca3ce00ae2471568af98",
-      "previousPath": null
-    },
-    {
-      "path": "mods/eternal-auction-claim-command-1.0.0.jar",
-      "sha256": "e82210042703a8f7f8481b19c535d793934f29df403904082af23f1a6fdade65",
-      "previousPath": null
-    },
-    {
-      "path": "mods/trade-cycling-fabric-1.21.1-1.0.23.jar",
-      "sha256": "a940e4cf69b1a0a4ddca3ee980da59c0e2100617317c18e232fcb27bf048da34",
-      "previousPath": null
-    },
-    {
-      "path": "mods/punchy-3.2c-fabric-1.21.1.jar",
-      "sha256": "e879396a8de36474c7338c39f35e3fcf6e996c33aa62b2ea7aacd0f2a36ecd61",
-      "previousPath": null
-    },
-    {
-      "path": "mods/Eternal-Extras-1.jar",
-      "sha256": "90fc7c39d90c843bd18f5a544adbcc550c86a62834fc4dc7f73ae1d7fc095d9b",
+      "sha256": "802d1f4cf73a4710b15ef44785f798bad6eb6a623fd81fecd7228016daeabd7d",
       "previousPath": null
     },
     {
@@ -419,13 +434,13 @@
       "previousPath": null
     },
     {
-      "path": "mods/eternal-texturas-1.1.2.jar",
-      "sha256": "d97f07e4e859ef43d131bbaf2abc428b0bf8555e2d005506223f72241c35c4a6",
+      "path": "mods/fabric-api-0.116.18-1.21.1.jar",
+      "sha256": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
       "previousPath": null
     },
     {
-      "path": "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar",
-      "sha256": "ca02f490cf28be9077078f5145d39f1415d2e6ba67acc6c037ad49009d10a7b0",
+      "path": "mods/punchy-3.2c-fabric-1.21.1.jar",
+      "sha256": "e879396a8de36474c7338c39f35e3fcf6e996c33aa62b2ea7aacd0f2a36ecd61",
       "previousPath": null
     },
     {
@@ -434,18 +449,23 @@
       "previousPath": null
     },
     {
-      "path": "config/eternal-client-graphics-licenses.txt",
-      "sha256": "a2a7361b1cdce3fde9a23fe54d18ea8612c225bfdc9a5d5629d9b2dee5b7363d",
+      "path": "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar",
+      "sha256": "ca02f490cf28be9077078f5145d39f1415d2e6ba67acc6c037ad49009d10a7b0",
       "previousPath": null
     },
     {
-      "path": "mods/eternal-caixas-nametags-1.0.1.jar",
-      "sha256": "3a75e73ac503a4d9cf8074b94081fe4b7af69a95e403e3c092c563b4bc420937",
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d",
       "previousPath": null
     },
     {
-      "path": "mods/eternal-pokebuilder-plus-0.3.29.jar",
-      "sha256": "9f0593afc80f898b19afcb5dcfbe33574e7587d01d193e9b6e17776186c38bbc",
+      "path": "mods/sodium-fabric-0.8.14-beta.3-mc1.21.1.jar",
+      "sha256": "cd9cffc2499ca80b64cfdcb2a906542ffbf5c023de7f3cba487ac56fea58d12a",
+      "previousPath": null
+    },
+    {
+      "path": "mods/trade-cycling-fabric-1.21.1-1.0.23.jar",
+      "sha256": "a940e4cf69b1a0a4ddca3ee980da59c0e2100617317c18e232fcb27bf048da34",
       "previousPath": null
     }
   ]
