@@ -354,6 +354,21 @@
   ],
   "removedFiles": [
     {
+      "path": "mods/eternal-auction-browser-compat-1.1.1.jar",
+      "sha256": "604db264c68f28497e96e271ec7ac61581e5e06572f4c75e3d9c9452229789f5",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-auction-claim-ui-1.0.1.jar",
+      "sha256": "d99aa6a3f56b24eb55c0ff2d2d5a20fb2ca8ba4e0ce47fa24b4be75dd9853fb2",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-caixas-nametags-1.0.1.jar",
+      "sha256": "3a75e73ac503a4d9cf8074b94081fe4b7af69a95e403e3c092c563b4bc420937",
+      "previousPath": null
+    },
+    {
       "path": "mods/eternal-mercador-rotativo-0.6.6.jar",
       "sha256": "8fd8f02db6c4ccdd0f3028a68823473c01739915b5cb08e225ad8597fd9929b1",
       "previousPath": null
@@ -361,6 +376,11 @@
     {
       "path": "mods/eternal-pokebuilder-plus-0.3.24.jar",
       "sha256": "e48a5e1afc877299996788e62f1f0605f7b2adaa95804ec4318df807bafff5d0",
+      "previousPath": null
+    },
+    {
+      "path": "mods/eternal-pokebuilder-plus-0.3.29.jar",
+      "sha256": "9f0593afc80f898b19afcb5dcfbe33574e7587d01d193e9b6e17776186c38bbc",
       "previousPath": null
     },
     {
@@ -374,38 +394,18 @@
       "previousPath": null
     },
     {
-      "path": "mods/Eternal-Visual.jar",
-      "sha256": "5021beac828286a0b371fb30ce27e34eea219c80913a8d54f03e721101182020",
-      "previousPath": null
-    },
-    {
-      "path": "mods/eternal-auction-browser-compat-1.1.1.jar",
-      "sha256": "604db264c68f28497e96e271ec7ac61581e5e06572f4c75e3d9c9452229789f5",
-      "previousPath": null
-    },
-    {
-      "path": "mods/eternal-auction-claim-ui-1.0.1.jar",
-      "sha256": "d99aa6a3f56b24eb55c0ff2d2d5a20fb2ca8ba4e0ce47fa24b4be75dd9853fb2",
-      "previousPath": null
-    },
-    {
       "path": "mods/eternal-texturas-1.1.2.jar",
       "sha256": "065c474bd8a1e94d025a11cefa7735af6e8eba92466a6aca40b742e8763f8861",
       "previousPath": null
     },
     {
+      "path": "mods/Eternal-Visual.jar",
+      "sha256": "5021beac828286a0b371fb30ce27e34eea219c80913a8d54f03e721101182020",
+      "previousPath": null
+    },
+    {
       "path": "mods/eternal-xp-crafts-1.1.0.jar",
       "sha256": "872976177eaaa9e72aa23f9dd747927f2bbf9ff30c8a6bc0095675a2e2d53984",
-      "previousPath": null
-    },
-    {
-      "path": "mods/eternal-caixas-nametags-1.0.1.jar",
-      "sha256": "3a75e73ac503a4d9cf8074b94081fe4b7af69a95e403e3c092c563b4bc420937",
-      "previousPath": null
-    },
-    {
-      "path": "mods/eternal-pokebuilder-plus-0.3.29.jar",
-      "sha256": "9f0593afc80f898b19afcb5dcfbe33574e7587d01d193e9b6e17776186c38bbc",
       "previousPath": null
     }
   ]
