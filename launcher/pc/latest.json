@@ -1,0 +1,206 @@
+{
+  "formatVersion": 1,
+  "version": "0.1.29",
+  "notes": "Launcher PC atualizado com substituição integral dos 33 JARs da extração server-capture-battle-20261227: 31 JARs de cliente embutidos, 2 JARs server-only identificados fora do cliente. Sincroniza também o feed remoto PC 0.1.61.",
+  "releaseUrl": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/tag/pc-launcher-v0.1.29",
+  "files": [
+    {
+      "path": "package.json",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/package.json",
+      "sha256": "15cae2dd0a0415f5a7b61376438ad7b5af289f44c4888501f947566098a20fcc",
+      "size": 1751
+    },
+    {
+      "path": "data/modpack.json",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/modpack.json",
+      "sha256": "91097b963361d92440d8d5ec3a43e69a60b457680fa35fe4a02d2d5ab9eeff1b",
+      "size": 31690
+    },
+    {
+      "path": "runtime-assets/mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "sha256": "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
+      "size": 139966403
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Core.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Core.jar",
+      "sha256": "0474c7f785c5ee66aa3dca9ff3f2ffe27b3a7d79dd3aaf004ff08a67a23435c0",
+      "size": 29114002
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Economia.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Economia.jar",
+      "sha256": "c8b23c1413d175f2ee074994b606480a681d438c3b417742002407ea9ea40cb3",
+      "size": 1849662
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Eventos.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Eventos.jar",
+      "sha256": "3c64ab5cec2e96856a677c73e0c61b26899cfb9771a28303530ad25b7c4c9614",
+      "size": 1554038
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Extras-2.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Extras-2.jar",
+      "sha256": "5be3f40ee230fc32ae001c6abfcd617dd7f12d8719694366208f3584920f71f4",
+      "size": 13720858
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Gameplay.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Gameplay.jar",
+      "sha256": "9ade441724e68b9ed8b93886fa8334ee6e7b42a7bb08398a26e6384487c9acd2",
+      "size": 5217198
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Mundo.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Mundo.jar",
+      "sha256": "edada2ad49470c54a6209e4af6802fcf7b30ca2ac7d2d8ee946bfd574bb112d9",
+      "size": 4854002
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Performance.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Performance.jar",
+      "sha256": "8133d778f2cfe0ce3822af75f3bc778046ac3b4aa517dc1a8a232fa38d13f121",
+      "size": 3062592
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Pokemon.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Pokemon.jar",
+      "sha256": "aedc6494e903afdd8c2b838c689048d38e276b296cc253196dd8f00b0132579d",
+      "size": 31836625
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Social.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Social.jar",
+      "sha256": "e5be15ec4d7805eca21db5f8196cd2fffd52e1b196315158d08f35ce616ad675",
+      "size": 1734508
+    },
+    {
+      "path": "runtime-assets/mods/Eternal-Visual-1.0.3.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/Eternal-Visual-1.0.3.jar",
+      "sha256": "3f6f069ac58192f9e104661da42326a4020d5efa0fad68c2aa74a0800f450c50",
+      "size": 4192797
+    },
+    {
+      "path": "runtime-assets/mods/eternal-bazar-fast-sell-0.1.3.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-bazar-fast-sell-0.1.3.jar",
+      "sha256": "f613109bccbacf3b9ac16f3d33a8483d7c8dcfcc943e5ccba8b522cdd7e23d3b",
+      "size": 12052
+    },
+    {
+      "path": "runtime-assets/mods/eternal-custom-skins-0.1.0.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-custom-skins-0.1.0.jar",
+      "sha256": "af55cbbb2fab95c7cc27e8071e9a8cfc70ee7368c8b8bd037db547285bb368fe",
+      "size": 40170
+    },
+    {
+      "path": "runtime-assets/mods/eternal-enchanting-0.3.25.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-enchanting-0.3.25.jar",
+      "sha256": "73c9c530a5cdb67f8d12cd1b2979b9f31cb186208b2ad8a94677d2445cd48e8f",
+      "size": 135609
+    },
+    {
+      "path": "runtime-assets/mods/eternal-global-chat-lock-0.1.1.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-global-chat-lock-0.1.1.jar",
+      "sha256": "1cc81652e0de931ca4bac2990879f3589ed3ac053336638670674100ac65a9a1",
+      "size": 8811
+    },
+    {
+      "path": "runtime-assets/mods/eternal-graves-patch-0.2.2.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-graves-patch-0.2.2.jar",
+      "sha256": "9704220a413b406ebba00f20bf81c61ec947a96094c3bd936c23f3623f0e0dcb",
+      "size": 46585
+    },
+    {
+      "path": "runtime-assets/mods/eternal-luz-1.0.1.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-luz-1.0.1.jar",
+      "sha256": "23c9641b305b89741a0f280e9ab4491c5d59f6bac2b990961cc6c6699234888c",
+      "size": 4102
+    },
+    {
+      "path": "runtime-assets/mods/eternal-main-menu-client-1.0.5.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-main-menu-client-1.0.5.jar",
+      "sha256": "34ba0ab4580c02d4777e77220c00ec67d1d49c6a1c5b3c399e7f85e662182162",
+      "size": 529122
+    },
+    {
+      "path": "runtime-assets/mods/eternal-mercador-rotativo-0.6.9.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-mercador-rotativo-0.6.9.jar",
+      "sha256": "65d6bb3acd126f7370dc66348134cb81a75cb954004f35095d32218d0aad2d9b",
+      "size": 119847
+    },
+    {
+      "path": "runtime-assets/mods/eternal-pc-fixes-0.1.3.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-pc-fixes-0.1.3.jar",
+      "sha256": "9d084236b30227a30dfbbedf5c860d6dec7fd65924d38234625563c1d1afa7af",
+      "size": 17195
+    },
+    {
+      "path": "runtime-assets/mods/eternal-pokebuilder-plus-0.3.27.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-pokebuilder-plus-0.3.27.jar",
+      "sha256": "01df0e7dcdf8fb86bbbfbd86c39ad13727e237f1e6a03247af059a55245797a7",
+      "size": 257811
+    },
+    {
+      "path": "runtime-assets/mods/eternal-raid-recovery-1.0.2.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-raid-recovery-1.0.2.jar",
+      "sha256": "8bcd8b15d6f2efe6276b5b4e5fbbe9d02f67178dd0458a8dcf7492d34d5e04a2",
+      "size": 8709
+    },
+    {
+      "path": "runtime-assets/mods/eternal-recipe-blocker-1.0.2.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-recipe-blocker-1.0.2.jar",
+      "sha256": "56e03d08b94ad7a6a2a1fef8b088fd115bb77b54a7371b6bd12fc4a80bc2f47a",
+      "size": 3713
+    },
+    {
+      "path": "runtime-assets/mods/eternal-server-fix-0.1.37.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-server-fix-0.1.37.jar",
+      "sha256": "9254c1ac054c5e6bca7579d876c87c967b11e1bbd431aa3f4bdaac8cc6382b2c",
+      "size": 274483
+    },
+    {
+      "path": "runtime-assets/mods/eternal-spawners-0.1.6.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-spawners-0.1.6.jar",
+      "sha256": "fdfdf1a89333ba0cded147c09e6b2e1059dd2a7af510cff667c60bc47ad5e7fe",
+      "size": 35949
+    },
+    {
+      "path": "runtime-assets/mods/eternal-sts-0.1.6.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-sts-0.1.6.jar",
+      "sha256": "deb4459d4e58ba4b3a088a4802fe1c6f91196a34fc0ca9c562fc37e77fcf9688",
+      "size": 37957
+    },
+    {
+      "path": "runtime-assets/mods/eternal-texturas-1.1.0.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-texturas-1.1.0.jar",
+      "sha256": "10b4437cf6d290463d53e575401173b3264a7c00dbc82dbada1b02525c547c0d",
+      "size": 87213601
+    },
+    {
+      "path": "runtime-assets/mods/eternal-tips-1.0.3.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/eternal-tips-1.0.3.jar",
+      "sha256": "90829c9656bcd3e1ff6ecefbda110db5c1a2bf8d09b170ad0d4b7a6c01894ad9",
+      "size": 12040
+    },
+    {
+      "path": "runtime-assets/mods/fabric-api-0.116.19-1.21.1.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/fabric-api-0.116.19-1.21.1.jar",
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d",
+      "size": 2453994
+    },
+    {
+      "path": "runtime-assets/mods/skinrestorer-2.11.1+1.21-fabric.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/skinrestorer-2.11.1%2B1.21-fabric.jar",
+      "sha256": "f935fd69abf5773c6d67592d19875faa21b857000ab15cc0f3cd431c44724f09",
+      "size": 291538
+    },
+    {
+      "path": "runtime-assets/mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "url": "https://github.com/luquinhash2016-maker/eternal-cobblemon-distribution/releases/download/pc-launcher-v0.1.29/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "sha256": "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b",
+      "size": 2234556
+    }
+  ]
+}
